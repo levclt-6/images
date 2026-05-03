@@ -1,1 +1,375 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>성근안경 | SEONGGEUN OPTICAL - CINEMATIC PRECISION</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Inter Font (FerrariSans Substitute) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'ferrari-red': '#da291c',
+                        'ferrari-red-active': '#b01e0a',
+                        'canvas': '#181818',
+                        'canvas-elevated': '#303030',
+                        'ink': '#ffffff',
+                        'body': '#969696',
+                        'hairline': '#303030',
+                    },
+                    spacing: {
+                        'xxxs': '4px',
+                        'xxs': '8px',
+                        'xs': '16px',
+                        'sm': '24px',
+                        'md': '32px',
+                        'lg': '48px',
+                        'xl': '64px',
+                        'xxl': '96px',
+                        'super': '128px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { 
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #181818;
+            color: #ffffff;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Typography overrides based on Brand Spec */
+        .display-mega { font-size: 80px; font-weight: 500; line-height: 1.05; letter-spacing: -1.6px; }
+        .display-lg { font-size: 36px; font-weight: 500; line-height: 1.2; letter-spacing: -0.36px; }
+        .caption-uppercase { font-size: 11px; font-weight: 600; line-height: 1.4; letter-spacing: 1.1px; text-transform: uppercase; }
+        
+        /* Ferrari Button Style: Sharp corners, Uppercase, Tracking */
+        .btn-primary {
+            background-color: #da291c;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            padding: 14px 32px;
+            height: 48px;
+            border-radius: 0px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s;
+        }
+        .btn-primary:active { background-color: #b01e0a; }
 
+        .btn-outline {
+            background-color: transparent;
+            color: #ffffff;
+            border: 1px solid #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            padding: 14px 32px;
+            height: 48px;
+            border-radius: 0px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Nav Link Tracking */
+        .nav-link { font-size: 13px; font-weight: 600; letter-spacing: 0.65px; text-transform: uppercase; }
+
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: editorialFade 0.8s ease; }
+        
+        @keyframes editorialFade {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Section dividers */
+        .hairline { height: 1px; background-color: #303030; width: 100%; }
+
+        /* Mobile specific font sizes */
+        @media (max-width: 640px) {
+            .display-mega { font-size: 48px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Top Navigation (Global) -->
+    <nav class="h-16 bg-canvas border-b border-hairline flex items-center justify-center sticky top-0 z-[100] px-6">
+        <div class="max-w-[1280px] w-full flex justify-between items-center">
+            <div class="flex items-center space-x-12">
+                <a href="#" class="text-ferrari-red text-xl font-bold tracking-tighter">성근안경</a>
+                <div class="hidden lg:flex space-x-8">
+                    <a href="#about" class="nav-link hover:text-ferrari-red transition-colors">About</a>
+                    <a href="#products" class="nav-link hover:text-ferrari-red transition-colors">Models</a>
+                    <a href="#services" class="nav-link hover:text-ferrari-red transition-colors">Precision</a>
+                    <a href="#booking" class="nav-link hover:text-ferrari-red transition-colors">Experience</a>
+                </div>
+            </div>
+            <div class="flex items-center space-x-6">
+                <a href="#booking" class="btn-primary scale-75 lg:scale-100">Booking</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section: Cinematic Full-bleed -->
+    <section class="relative h-screen min-h-[700px] w-full flex items-end overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1611222777277-61319d63ca94?w=1920&auto=format&fit=crop&q=80" 
+                 alt="Cinematic Eyewear" class="w-full h-full object-cover">
+            <!-- Atmospheric Darken Gradient -->
+            <div class="absolute inset-0 bg-gradient-to-t from-[#181818] via-transparent to-transparent opacity-80"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-[1280px] mx-auto w-full px-6 pb-xxl">
+            <h1 class="display-mega mb-xs">성근안경</h1>
+            <p class="text-[21px] text-body mb-lg max-w-xl">당신의 선명한 일상을 디자인합니다.<br>시각적 한계를 넘어서는 정밀함의 미학.</p>
+            <div class="flex flex-col sm:flex-row gap-xs">
+                <a href="#booking" class="btn-primary">예약하기</a>
+                <a href="#products" class="btn-outline">컬렉션 보기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. About Section: Dark Canvas Editorial -->
+    <section id="about" class="py-xxl bg-canvas px-6">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="grid lg:grid-cols-2 gap-xl items-center">
+                <div>
+                    <span class="caption-uppercase text-ferrari-red mb-xs block">Experience</span>
+                    <h2 class="display-lg mb-md leading-tight">15년의 경력,<br>국가면허 소지 안경사의 전문성</h2>
+                    <p class="text-body text-[17px] leading-relaxed mb-lg">
+                        안경은 단순한 도구가 아닌 시각의 연장선입니다. 성근안경은 15년간 축적된 검안 데이터를 바탕으로 개개인의 라이프스타일에 맞춘 최적화된 시야를 설계합니다.
+                    </p>
+                    <div class="hairline mb-md"></div>
+                    <div class="flex space-x-12">
+                        <div>
+                            <div class="text-[36px] font-medium text-ferrari-red">15+</div>
+                            <div class="caption-uppercase text-muted">Years Exp</div>
+                        </div>
+                        <div>
+                            <div class="text-[36px] font-medium text-ferrari-red">0.01</div>
+                            <div class="caption-uppercase text-muted">Precision</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <img src="https://github.com/levclt-6/images/blob/main/image3.png?raw=true" alt="Product Precision" class="w-full grayscale hover:grayscale-0 transition-all duration-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Products: White Editorial Band (Preowned Context) -->
+    <section id="products" class="py-xxl bg-white text-canvas px-6">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="text-center mb-xl">
+                <span class="caption-uppercase text-ferrari-red mb-xs block">Selection</span>
+                <h2 class="display-lg text-canvas">에디토리얼 컬렉션</h2>
+            </div>
+
+            <!-- Tab Menu -->
+            <div class="flex justify-center space-x-xs mb-xl">
+                <button onclick="openTab(event, 'opticals')" class="tab-btn px-xs py-xxs border border-canvas font-bold text-[12px] uppercase tracking-widest bg-canvas text-white">Opticals</button>
+                <button onclick="openTab(event, 'sunglasses')" class="tab-btn px-xs py-xxs border border-gray-200 font-bold text-[12px] uppercase tracking-widest hover:border-canvas">Sunglasses</button>
+                <button onclick="openTab(event, 'lenses')" class="tab-btn px-xs py-xxs border border-gray-200 font-bold text-[12px] uppercase tracking-widest hover:border-canvas">Lenses</button>
+            </div>
+
+            <div id="opticals" class="tab-content active">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-xs">
+                    <!-- Feature Card Light -->
+                    <div class="border border-gray-100 p-8 flex flex-col items-center text-center bg-white hover:bg-[#f7f7f7] transition-colors">
+                        <img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-contain mb-8 mix-blend-multiply" alt="Optical Frame">
+                        <h3 class="text-[18px] font-semibold mb-xs uppercase tracking-tight">티타늄 컬렉션</h3>
+                        <p class="text-body text-[14px] mb-md">초경량 항공 티타늄 소재의 극한의 견고함</p>
+                        <a href="#booking" class="btn-primary w-full">상세 보기</a>
+                    </div>
+                    <div class="border border-gray-100 p-8 flex flex-col items-center text-center bg-white hover:bg-[#f7f7f7] transition-colors">
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-contain mb-8 mix-blend-multiply" alt="Optical Frame">
+                        <h3 class="text-[18px] font-semibold mb-xs uppercase tracking-tight">프리미엄 하우스</h3>
+                        <p class="text-body text-[14px] mb-md">유럽 하우스 브랜드의 독보적인 아이코닉 디자인</p>
+                        <a href="#booking" class="btn-primary w-full">상세 보기</a>
+                    </div>
+                    <div class="border border-gray-100 p-8 flex flex-col items-center text-center bg-white hover:bg-[#f7f7f7] transition-colors">
+                        <img src="https://images.unsplash.com/photo-1511499767390-a73359580af4?auto=format&fit=crop&w=600&q=80" class="w-full h-48 object-contain mb-8 mix-blend-multiply" alt="Optical Frame">
+                        <h3 class="text-[18px] font-semibold mb-xs uppercase tracking-tight">미니멀리스트</h3>
+                        <p class="text-body text-[14px] mb-md">심플함을 극대화한 프레임리스 테크놀로지</p>
+                        <a href="#booking" class="btn-primary w-full">상세 보기</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Other Tab Placeholders -->
+            <div id="sunglasses" class="tab-content text-center py-xl">Sunglasses Collection coming soon.</div>
+            <div id="lenses" class="tab-content text-center py-xl">Lens Technology update.</div>
+        </div>
+    </section>
+
+    <!-- 5. Livery Band: Rosso Corsa Accent -->
+    <section class="bg-ferrari-red py-xl text-white text-center">
+        <div class="max-w-[1280px] mx-auto px-6">
+            <h2 class="display-lg">오차 없는 정밀 측정, 최신식 3D 검안 기기 도입</h2>
+            <p class="text-[14px] font-bold tracking-[2px] uppercase mt-xs opacity-80">Refraction Test Excellence</p>
+        </div>
+    </section>
+
+    <!-- 6. Services: Spec & Race Surface Style -->
+    <section id="services" class="py-xxl bg-canvas px-6">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="grid md:grid-cols-4 gap-xs mb-super">
+                <div class="border-l-4 border-ferrari-red pl-6 py-4">
+                    <div class="text-[64px] font-bold leading-none apple-tight">01</div>
+                    <div class="caption-uppercase text-body mt-2">Vision Analysis</div>
+                    <div class="text-[18px] font-medium mt-1">시력 정밀 검사</div>
+                </div>
+                <div class="border-l-4 border-hairline pl-6 py-4">
+                    <div class="text-[64px] font-bold leading-none apple-tight">02</div>
+                    <div class="caption-uppercase text-body mt-2">Consultation</div>
+                    <div class="text-[18px] font-medium mt-1">라이프스타일 상담</div>
+                </div>
+                <div class="border-l-4 border-hairline pl-6 py-4">
+                    <div class="text-[64px] font-bold leading-none apple-tight">03</div>
+                    <div class="caption-uppercase text-body mt-2">Lens Tech</div>
+                    <div class="text-[18px] font-medium mt-1">맞춤 렌즈 추천</div>
+                </div>
+                <div class="border-l-4 border-hairline pl-6 py-4">
+                    <div class="text-[64px] font-bold leading-none apple-tight">04</div>
+                    <div class="caption-uppercase text-body mt-2">Precision Fit</div>
+                    <div class="text-[18px] font-medium mt-1">1:1 정밀 피팅</div>
+                </div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row justify-between items-center bg-canvas-elevated p-xl">
+                <div class="mb-lg lg:mb-0 max-w-2xl">
+                    <h3 class="text-3xl font-medium mb-xs">정밀 피팅(Precision Fitting)의 가치</h3>
+                    <p class="text-body leading-relaxed">
+                        안경이 얼굴에 편안하게 고정되도록 조정하는 정밀 작업입니다. 성근안경은 고객의 코 높이, 귀의 경사각, 얼굴 폭을 1mm 단위로 조정하여 장시간 착용에도 압박 없는 최적의 피팅을 제공합니다.
+                    </p>
+                </div>
+                <i class="fas fa-microchip text-[80px] text-ferrari-red opacity-20"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Booking: Dark Configurator Surface -->
+    <section id="booking" class="py-xxl bg-[#121212] px-6">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="flex flex-col lg:flex-row border border-hairline">
+                <div class="lg:w-1/2 p-xl border-r border-hairline">
+                    <h2 class="display-lg mb-xl">방문 예약하기</h2>
+                    <form id="booking-form" class="space-y-sm">
+                        <div class="grid grid-cols-2 gap-xs">
+                            <input type="text" placeholder="NAME" required class="bg-canvas border border-hairline text-white px-xs py-xxs focus:outline-none focus:border-ferrari-red">
+                            <input type="tel" placeholder="PHONE" required class="bg-canvas border border-hairline text-white px-xs py-xxs focus:outline-none focus:border-ferrari-red">
+                        </div>
+                        <input type="date" required class="w-full bg-canvas border border-hairline text-white px-xs py-xxs focus:outline-none focus:border-ferrari-red">
+                        <button type="submit" class="btn-primary w-full">예약 확정하기</button>
+                    </form>
+                    
+                    <div class="mt-xl space-y-xxs text-body">
+                        <div class="flex items-center space-x-xs">
+                            <i class="fas fa-phone text-ferrari-red"></i>
+                            <span>02-362-4680</span>
+                        </div>
+                        <div class="flex items-center space-x-xs">
+                            <i class="fas fa-map-marker-alt text-ferrari-red"></i>
+                            <span>서울시 구로구 디지털로 243</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 min-h-[400px]">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.7126135831964!2d126.8929007!3d37.485223!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357c9e1596700001%3A0x6b1d46f5c6d36e2f!2z7ISc7Jq47Yq567OE7IucIOq1rOuhnOq1rCDrlJTripDthLTroZwgMjQz!5e0!3m2!1sko!2skr!4v1714545000000!5m2!1sko!2skr" 
+                        class="w-full h-full border-0 grayscale invert opacity-70" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="bg-canvas py-xl border-t border-hairline px-6 text-center lg:text-left">
+        <div class="max-w-[1280px] mx-auto flex flex-col lg:flex-row justify-between items-center lg:items-start gap-lg">
+            <div>
+                <h4 class="nav-link text-ferrari-red mb-xs">성근안경</h4>
+                <p class="text-body text-[13px] max-w-sm">당신의 모든 순간을 위한 선명함. 정밀한 기술력과 정직한 철학으로 신뢰를 약속합니다.</p>
+            </div>
+            <div class="flex space-x-xl">
+                <div class="text-[12px] text-body">
+                    <div class="caption-uppercase mb-xxs">Connect</div>
+                    <a href="#" class="block hover:text-white transition-colors">Instagram</a>
+                    <a href="#" class="block hover:text-white transition-colors">KakaoTalk</a>
+                </div>
+                <div class="text-[12px] text-body">
+                    <div class="caption-uppercase mb-xxs">Legal</div>
+                    <a href="#" class="block hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="block hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-[1280px] mx-auto mt-xl pt-lg border-t border-hairline flex flex-col md:flex-row justify-between items-center text-[11px] text-muted tracking-widest uppercase">
+            <span>© 2026 SEONGGEUN OPTICAL. ALL RIGHTS RESERVED.</span>
+            <span class="mt-xs md:mt-0">Crafted for Excellence</span>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Tab UI
+        function openTab(evt, tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-canvas', 'text-white', 'border-canvas');
+                btn.classList.add('border-gray-200', 'text-canvas');
+            });
+
+            document.getElementById(tabId).classList.add('active');
+            evt.currentTarget.classList.add('bg-canvas', 'text-white', 'border-canvas');
+            evt.currentTarget.classList.remove('border-gray-200', 'text-canvas');
+        }
+
+        // Form Submit Simulation
+        document.getElementById('booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            
+            btn.innerText = 'PROCESSING...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                const toast = document.createElement('div');
+                toast.className = 'fixed bottom-10 left-1/2 -translate-x-1/2 bg-ferrari-red text-white px-xl py-xs font-bold tracking-widest uppercase z-[1000]';
+                toast.innerText = 'RESERVATION CONFIRMED';
+                document.body.appendChild(toast);
+                
+                btn.innerText = originalText;
+                btn.disabled = false;
+                e.target.reset();
+
+                setTimeout(() => toast.remove(), 4000);
+            }, 1200);
+        });
+    </script>
+</body>
+</html>
